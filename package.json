@@ -1,0 +1,41 @@
+{
+  "name": "finance-data-processing-dashboard",
+  "version": "1.0.0",
+  "description": "Production-ready backend for finance data processing and access control dashboard",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "test": "jest --runInBand",
+    "lint": "echo \"No lint configuration provided\""
+  },
+  "keywords": [
+    "finance",
+    "express",
+    "mongodb",
+    "jwt",
+    "dashboard"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0",
+    "express-validator": "^7.2.0",
+    "helmet": "^8.0.0",
+    "http-status-codes": "^2.3.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.6.1",
+    "morgan": "^1.10.0",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "mongodb-memory-server": "^10.0.1",
+    "nodemon": "^3.1.4",
+    "supertest": "^7.0.0"
+  }
+}
